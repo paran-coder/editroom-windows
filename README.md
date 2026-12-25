@@ -2,7 +2,7 @@
 
 Mac용 영상 편집기 [Editroom](https://github.com/robbietilton/Editroom)을 옮긴 **비공식** Windows 버전입니다. 원작자가 만들거나 보증한 앱이 아닙니다.
 
-**[최신 버전 내려받기](https://github.com/paran-coder/editroom-windows/releases/latest)**
+**[소개 페이지 보기](https://paran-coder.github.io/editroom-windows/)** · **[최신 버전 내려받기](https://github.com/paran-coder/editroom-windows/releases/latest)**
 
 Windows 11(64비트)에서 확인했습니다.
 
